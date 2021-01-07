@@ -3,6 +3,6 @@
 
 | Resources        | Description          |
 | ------------- |:-------------:|
-|[Meeting Minutes](http://github.com) | List of all our meeting minutes |
+|[Meeting Minutes](https://github.com/CurtStone/StPaulsIT/wiki/Meeting-Minutes) | List of all our meeting minutes |
 |[Documentation](http://github.com)     | How To's      |
 | [Inventory](http://github.com) | IT assets      
