@@ -5,4 +5,4 @@
 | ------------- |:-------------:|
 |[Meeting Minutes](https://github.com/CurtStone/StPaulsIT/wiki/Meeting-Minutes) | List of all our meeting minutes |
 |[Documentation](https://github.com/CurtStone/StPaulsIT/wiki/Documentation)     | How To's      |
-| [Inventory](http://github.com) | IT assets      
+| [Inventory](https://github.com/CurtStone/StPaulsIT/wiki/Inventory) | IT assets      
