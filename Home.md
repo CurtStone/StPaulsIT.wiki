@@ -1,4 +1,4 @@
-# Welcome to the StPaulsIT wiki!  
+# Welcome to the St. Pauls IT wiki!  
 ## This is where we store all of our meeting minutes, documentation and Inventory of IT Assets
 
 | Resources        | Description          |
